@@ -110,11 +110,23 @@ I build **full-stack web applications** and **data-driven tools**, from Spring B
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tharun1564&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg" />
+  <img alt="Contribution Graph" src="./dist/github-contribution-grid-snake.svg" />
+</picture>
 
-<br/><br/>
+</div>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Tharun1564&theme=onedark&no-frame=true&margin-w=12&row=1&column=6" alt="GitHub Trophies" />
+---
+
+## 🏅 Achievements
+
+<div align="center">
+
+![Public Repos](https://img.shields.io/badge/Public_Repositories-11-blue?style=for-the-badge&logo=github&logoColor=white)
+![Languages](https://img.shields.io/badge/Languages-4-orange?style=for-the-badge&logo=codeforces&logoColor=white)
+![Full Stack](https://img.shields.io/badge/Full--Stack_Project-Banking_System-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React_Learning-Redux_%26_Routing-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 
 </div>
 
@@ -137,22 +149,14 @@ I build **full-stack web applications** and **data-driven tools**, from Spring B
 
 ---
 
-## 🏅 Highlights
-
-- 🏦 Built a full-stack banking system with JWT authentication, loan EMI scheduling, and fixed deposits
-- 🧩 Built projects across **Java, Python, and JavaScript**, covering backend, frontend, and AI
-- 📚 Structured React learning repo covering props, state, routing, and Redux
-
----
-
 <div align="center">
 
 ## 📫 Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tharun1564)
 <!-- Replace the two links below with your real details. -->
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](tharunindu155@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/thatipathri-tharun-a757822a6)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://github.com/Tharun1564)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://github.com/Tharun1564)
 
 <br/>
 
